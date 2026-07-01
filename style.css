@@ -1,0 +1,331 @@
+/* Reset and Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+:root {
+    --bg-dark: #222533;
+    --accent-yellow: #F4B449;
+    --text-light: #FFFFFF;
+    --text-dark: #333333;
+    --pill-bg: #FFFFFF;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    color: var(--text-dark);
+}
+
+.cv-container {
+    width: 100%;
+    max-width: 900px;
+    background-color: #ffffff;
+    display: flex;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 40%;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    padding: 3rem 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.shape-top-left {
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 200px;
+    height: 150px;
+    background-color: var(--accent-yellow);
+    transform: rotate(-15deg);
+    z-index: -1;
+}
+
+.header {
+    margin-bottom: 3rem;
+    position: relative;
+    z-index: 2;
+}
+
+.header h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+
+.header h1 span {
+    text-transform: uppercase;
+}
+
+.header h2 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    letter-spacing: 0.5px;
+}
+
+.header-line {
+    width: 60px;
+    height: 5px;
+    background-color: var(--accent-yellow);
+}
+
+.section {
+    margin-bottom: 2.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+.pill-title-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--pill-bg);
+    color: var(--text-dark);
+    padding: 0.5rem 1.5rem 0.5rem 2.5rem;
+    border-radius: 25px;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-transform: lowercase;
+}
+
+.pill-title-container::before {
+    content: '';
+    position: absolute;
+    left: 12px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--text-dark);
+    border-radius: 50%;
+}
+
+.contact ul {
+    list-style: none;
+}
+
+.contact li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    font-weight: 300;
+}
+
+.icon-circle {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 28px;
+    height: 28px;
+    border: 1.5px solid var(--accent-yellow);
+    border-radius: 50%;
+    color: var(--accent-yellow);
+    margin-right: 15px;
+    font-size: 0.8rem;
+}
+
+.skills ul {
+    list-style: none;
+}
+
+.skills li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+    font-weight: 300;
+}
+
+.stars {
+    color: var(--accent-yellow);
+    font-size: 0.9rem;
+}
+
+.stars .half-star {
+    opacity: 0.3;
+}
+
+.languages ul {
+    list-style: none;
+    padding-left: 1.5rem;
+}
+
+.languages li {
+    position: relative;
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+    font-weight: 300;
+}
+
+.languages li::before {
+    content: '•';
+    position: absolute;
+    left: -1.5rem;
+    color: var(--text-light);
+}
+
+.shape-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.shape-yellow {
+    position: absolute;
+    bottom: -50px;
+    left: -20px;
+    width: 150%;
+    height: 100px;
+    background-color: var(--accent-yellow);
+    transform: rotate(15deg);
+}
+
+.shape-white {
+    position: absolute;
+    bottom: -80px;
+    left: -20px;
+    width: 150%;
+    height: 100px;
+    background-color: #ffffff;
+    transform: rotate(15deg);
+}
+
+/* Main Content Styles */
+.main-content {
+    width: 60%;
+    padding: 3rem;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-image-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 350px;
+    height: 350px;
+    overflow: hidden;
+    border-bottom-left-radius: 50%;
+}
+
+.image-shape-bg {
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-dark);
+    z-index: -1;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    clip-path: polygon(25% 0%, 100% 0, 100% 75%, 75% 100%, 0 100%, 0% 25%);
+    border-radius: 15px;
+}
+
+.content-section {
+    margin-top: 1rem;
+    margin-bottom: 2.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* Push first section down below the image slightly */
+.content-section:first-of-type {
+    margin-top: 18rem;
+}
+
+.yellow-pill {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--accent-yellow);
+    color: var(--bg-dark);
+    padding: 0.4rem 1.5rem 0.4rem 1.2rem;
+    border-radius: 20px;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.bullet-dark {
+    width: 6px;
+    height: 6px;
+    background-color: var(--bg-dark);
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.content-section p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    font-weight: 400;
+    text-align: justify;
+}
+
+.timeline-item {
+    margin-bottom: 1.2rem;
+}
+
+.timeline-item h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: var(--text-dark);
+}
+
+.timeline-item ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+}
+
+.timeline-item li {
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-bottom: 0.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .cv-container {
+        flex-direction: column;
+    }
+    .sidebar, .main-content {
+        width: 100%;
+    }
+    .content-section:first-of-type {
+        margin-top: 2rem;
+    }
+    .profile-image-container {
+        position: relative;
+        width: 100%;
+        height: 300px;
+        border-bottom-left-radius: 0;
+    }
+    .profile-img {
+        border-bottom-left-radius: 0;
+        clip-path: none;
+    }
+}
